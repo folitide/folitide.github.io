@@ -2,16 +2,16 @@
 
 Ứng dụng đọc và sửa PDF miễn phí cho Windows.
 
-- **Trang web:** https://kunkela2004.github.io/folitide-reader/
+- **Trang web:** https://folitide.github.io/
 - **Tải về:** https://github.com/Kunkela2004/folitide-reader/releases/latest
 
-Kho này chứa các tệp của trang web và bộ cài của từng phiên bản.
+Kho này chỉ chứa các tệp của trang web. Bộ cài của từng phiên bản ở kho [folitide-reader](https://github.com/Kunkela2004/folitide-reader).
 
 ---
 
 Free PDF reader and editor for Windows.
 
-- **Website:** https://kunkela2004.github.io/folitide-reader/en/
+- **Website:** https://folitide.github.io/en/
 - **Download:** https://github.com/Kunkela2004/folitide-reader/releases/latest
 
-This repository holds the website files and the installer of each version.
+This repository holds only the website files. The installers are in the [folitide-reader](https://github.com/Kunkela2004/folitide-reader) repository.
